@@ -1,0 +1,206 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===========================
+   RESET
+=========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f8fafc;
+    color: #1f2937;
+    line-height: 1.7;
+}
+
+/* ===========================
+   VARIABLES
+=========================== */
+
+:root {
+
+    --primary: #4f46e5;
+    --secondary: #6366f1;
+
+    --dark: #111827;
+
+    --light: #ffffff;
+
+    --gray: #6b7280;
+
+    --border: #e5e7eb;
+
+    --shadow: 0 4px 12px rgba(0, 0, 0, .08);
+
+}
+
+/* ===========================
+   COMMON
+=========================== */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+section {
+    padding: 80px 0;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--dark);
+}
+
+p {
+    color: var(--gray);
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-size: 2.3rem;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    max-width: 650px;
+    margin: auto;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.btn {
+
+    display: inline-block;
+
+    background: var(--primary);
+
+    color: #fff;
+
+    padding: 12px 28px;
+
+    border-radius: 30px;
+
+    transition: .3s;
+
+    font-weight: 600;
+
+}
+
+.btn:hover {
+
+    background: var(--secondary);
+
+}
+
+.btn-outline {
+
+    display: inline-block;
+
+    border: 2px solid var(--primary);
+
+    color: var(--primary);
+
+    padding: 12px 28px;
+
+    border-radius: 30px;
+
+    margin-left: 15px;
+
+    transition: .3s;
+
+}
+
+.btn-outline:hover {
+
+    background: var(--primary);
+
+    color: #fff;
+
+}
+
+/* ===========================
+   DARK MODE
+=========================== */
+
+body.dark {
+
+    background: #111827;
+
+    color: #f9fafb;
+
+}
+
+body.dark h1,
+body.dark h2,
+body.dark h3 {
+
+    color: #fff;
+
+}
+
+body.dark p {
+
+    color: #d1d5db;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px) {
+
+    .btn,
+    .btn-outline {
+
+        display: block;
+
+        width: 220px;
+
+        text-align: center;
+
+        margin: 10px auto;
+
+    }
+
+    .section-title h2 {
+
+        font-size: 2rem;
+
+    }
+
+}

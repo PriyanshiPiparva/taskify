@@ -1,0 +1,221 @@
+/* ===========================
+   HERO SECTION
+=========================== */
+
+.hero {
+    background: #eef4ff;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    max-width: 500px;
+}
+
+.hero-btns {
+    display: flex;
+    gap: 15px;
+}
+
+.hero-image img {
+    border-radius: 12px;
+}
+
+/* ===========================
+   FEATURES
+=========================== */
+
+.features {
+    background: #fff;
+}
+
+.features .card {
+    text-align: center;
+}
+
+/* ===========================
+   BLOG
+=========================== */
+
+.blog {
+    background: #f8fafc;
+}
+
+.blog .card h3 {
+    margin: 15px 0;
+}
+
+.blog .card p {
+    margin-bottom: 20px;
+}
+
+/* ===========================
+   PRICING
+=========================== */
+
+.pricing {
+    background: #fff;
+}
+
+.pricing h2{
+    text-align: center;
+}
+
+.pricing .card {
+    text-align: center;
+}
+
+.pricing .btn {
+    margin-top: 20px;
+}
+
+/* ===========================
+   TESTIMONIALS
+=========================== */
+
+.testimonials {
+    background: #f8fafc;
+}
+
+.testimonials .card {
+    text-align: center;
+}
+
+/* ===========================
+   FAQ
+=========================== */
+
+.faq {
+    background: #fff;
+}
+
+.faq-item {
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+/* ===========================
+   CONTACT CTA
+=========================== */
+
+.contact-cta {
+    background: #f8fafc;
+    color: black;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.contact-cta h2 {
+    color: black;
+    font-size: 2.3rem;
+    margin-bottom: 15px;
+}
+
+.contact-cta p {
+    color: #111827;
+    margin-bottom: 30px;
+}
+
+.contact-cta .btn {
+    background: #4f46e5;
+    color: white;
+}
+
+.contact-cta .btn:hover {
+    background: #f3f4f6;
+}
+
+/* ===========================
+   CONTACT PAGE
+=========================== */
+
+.contact {
+    background: #f8fafc;
+}
+
+.contact h2{
+    text-align: center;
+}
+
+.contact form {
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+/* ===========================
+   DARK MODE
+=========================== */
+
+body.dark .hero {
+    background: #1f2937;
+}
+
+body.dark .features,
+body.dark .pricing,
+body.dark .faq {
+    background: #111827;
+}
+
+body.dark .blog,
+body.dark .testimonials,
+body.dark .contact {
+    background: #1f2937;
+}
+
+body.dark .contact form {
+    background: #111827;
+}
+
+body.dark .contact-cta {
+    background: #1f2937;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px) {
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-content p {
+        margin: auto;
+        margin-bottom: 25px;
+    }
+
+    .hero-btns {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .contact form {
+        padding: 25px;
+    }
+
+}
+
+@media(max-width:576px) {
+
+    .hero-content h1 {
+        font-size: 1.9rem;
+    }
+
+    .section-title h2 {
+        font-size: 1.8rem;
+    }
+
+}
